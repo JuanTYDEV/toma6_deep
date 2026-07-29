@@ -1,0 +1,14 @@
+{
+  "name": "toma6",
+  "version": "1.0.0",
+  "description": "Juego de cartas Toma 6 multijugador en red local",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.21.0",
+    "socket.io": "^4.7.5"
+  }
+}
